@@ -1,3 +1,5 @@
+(from @bryanc806)
+
 # Comm board connector pinout (112 pin card edge)
 
 ```text
